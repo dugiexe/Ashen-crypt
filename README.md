@@ -3,7 +3,7 @@
 
 A three-act dark-fantasy 2D action game playable right in your browser on **mobile and desktop**—built with pure HTML, CSS, and JavaScript in a single `index.html` file.
 
-**Play Live:** https://dugiexe.github.io/ashen-crypt/
+**Play Live:** [https://dugiexe.github.io/Ashen-crypt/](https://dugiexe.github.io/Ashen-crypt/)
 
 ---
 
